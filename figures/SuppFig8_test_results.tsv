@@ -1,0 +1,2 @@
+n	pairwise_beta	pairwise_standard_error	pairwise_r_squared	pairwise_pearson_r	pairwise_p_value	lasso_partial_r_squared	lasso_coefficient	lasso_p_value
+299	0.423487627492347	0.0969388582774616	0.0603784776800558	0.245720324108642	1.7299428344815e-05	0.0477039835377141	0.351028899987425	0.000164407903794135
